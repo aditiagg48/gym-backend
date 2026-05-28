@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pro Ultimate Gym</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Pro Ultimate Gym</h1>
+    <p>Transform Your Body. Transform Your Life.</p>
+  </header>
+
+  <section id="plans">
+    <h2>Membership Plans</h2>
+
+    <div class="plans">
+      <div class="card">
+        <h3>Basic</h3>
+        <p class="price">₹999/month</p>
+        <ul>
+          <li>✔ Gym Access</li>
+          <li>✔ Locker Access</li>
+        </ul>
+        <button class="btn" onclick="showQR('999')">Join Now</button>
+      </div>
+
+      <div class="card">
+        <h3>Pro</h3>
+        <p class="price">₹1,999/month</p>
+        <ul>
+          <li>✔ Gym + Cardio</li>
+          <li>✔ Diet Plan</li>
+          <li>✔ Locker</li>
+        </ul>
+        <button class="btn" onclick="showQR('1999')">Join Now</button>
+      </div>
+
+      <div class="card">
+        <h3>Elite</h3>
+        <p class="price">₹2,999/month</p>
+        <ul>
+          <li>✔ Personal Trainer</li>
+          <li>✔ Diet Plan</li>
+          <li>✔ Full Access</li>
+        </ul>
+        <button class="btn" onclick="showQR('2999')">Join Now</button>
+      </div>
+    </div>
+
+    <div id="membershipForm" class="membership-form">
+      <h2>Membership Details</h2>
+    
+      <input type="text" id="name" placeholder="Enter Name">
+    
+      <input type="email" id="email" placeholder="Enter Email">
+    
+      <input type="tel" id="phone" placeholder="Enter Phone Number">
+    
+      <button class="btn" onclick="proceedPayment()">
+        Proceed to Payment
+      </button>
+    </div>
+
+    <div id="paymentBox" class="payment-box">
+      <h2>Pay Membership</h2>
+      <p>Pay directly to gym owner's account</p>
+      <h3 id="amountText"></h3>
+      <p>UPI ID: gymowner@upi</p>
+
+      <img id="qrImage" class="qr" src="" alt="UPI QR Code">
+
+      <p>Scan QR to complete payment</p>
+    </div>
+  </section>
+
+  <footer>
+    <h3>Contact Us</h3>
+    <p>📍 Khanna | 📞 +91 9876543210</p>
+  </footer>
+  <script src="./script.js"></script>
+</body>
+</html>

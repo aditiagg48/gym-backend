@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gym Owner Login</title>
+
+  <style>
+
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body{
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+
+      background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b
+      );
+    }
+
+    .login-box{
+      width: 400px;
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow:
+        0 10px 30px
+        rgba(0,0,0,0.3);
+    }
+
+    h1{
+      text-align: center;
+      margin-bottom: 30px;
+      color: #111827;
+    }
+
+    .input-group{
+      margin-bottom: 20px;
+    }
+
+    label{
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+      color: #374151;
+    }
+
+    input{
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      outline: none;
+    }
+
+    input:focus{
+      border-color: #2563eb;
+    }
+
+    button{
+      width: 100%;
+      padding: 14px;
+      background: #ef4444;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover{
+      background: #dc2626;
+    }
+    .button-group{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.change-btn{
+  background: #2563eb;
+}
+
+.change-btn:hover{
+  background: #1d4ed8;
+}
+
+  </style>
+</head>
+
+<body>
+
+  <div class="login-box">
+
+    <h1>Gym Owner Login</h1>
+
+    <div class="input-group">
+      <label>Email</label>
+
+      <input
+        type="email"
+        id="email"
+        placeholder="Enter Email"
+      >
+    </div>
+
+    <div class="input-group">
+      <label>Password</label>
+
+      <input
+        type="password"
+        id="password"
+        placeholder="Enter Password"
+      >
+    </div>
+
+    <div class="button-group">
+
+        <button onclick="login()">
+          Login
+        </button>
+      
+        <button
+          class="change-btn"
+          onclick="window.location.href='change-password.html'"
+        >
+          Change Password
+        </button>
+      
+      </div>
+
+  </div>
+  
+
+  <script src="login.js"></script>
+
+</body>
+</html>
